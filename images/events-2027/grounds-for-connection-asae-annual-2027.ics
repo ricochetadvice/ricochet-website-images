@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ricochet//Events//EN
+BEGIN:VEVENT
+UID:EVGC202702@ricochetadvice.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270809T163000Z
+DTEND:20270809T183000Z
+SUMMARY:Grounds for Connection with Ricochet
+LOCATION:Amélie's Uptown\, 380 S College St\, Charlotte\, NC 28202
+DESCRIPTION:Free coffee with Ricochet\, during the ASAE Annual Meeting. Show up anytime between 12:30 and 2:30 p.m. ET. About a 3-minute walk from the convention center.
+END:VEVENT
+END:VCALENDAR
