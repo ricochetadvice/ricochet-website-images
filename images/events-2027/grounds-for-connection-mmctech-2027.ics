@@ -1,13 +1,20 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Ricochet//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:EVGC202701@ricochetadvice.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261223T070000Z
 DTSTART:20270511T163000Z
 DTEND:20270511T183000Z
 SUMMARY:Grounds for Connection with Ricochet
 LOCATION:La Colombe\, 924 Blagden Alley NW\, Washington\, DC 20001
-DESCRIPTION:Free coffee with Ricochet\, during ASAE MMC+Tech. Show up anytime between 12:30 and 2:30 p.m. ET. About a 6-minute walk from the convention center.
+DESCRIPTION:Free coffee with Ricochet during ASAE MMC+Tech. Show up anyti
+ me between 12:30 and 2:30 p.m. ET.\n\nLa Colombe\n924 Blagden Alley NW\n
+ Washington\, DC 20001\nAbout a 6-minute walk from the convention center.
+  The shop is inside the alley.\n\nGoogle Maps: https://www.google.com/ma
+ ps/search/?api=1&query=La+Colombe+924+Blagden+Alley+NW+Washington+DC+200
+ 01\n\nQuestions? Call Chris Gloede at 773-510-6066.
 END:VEVENT
 END:VCALENDAR
